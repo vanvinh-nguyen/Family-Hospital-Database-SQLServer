@@ -65,4 +65,14 @@ The database schema comprises **11 relational tables**, fully normalized to **3N
 * **Management Tool:** SQL Server Management Studio (SSMS) or Azure Data Studio
 
 ### Option 1: Execute via T-SQL Script (Recommended)
-1
+1. Launch **SSMS** and connect to your SQL Server instance.
+2. Open `sql/NHOM2_QUANLYPHONGKHAM.sql` (`Ctrl + O`).
+3. Highlight and execute (`F5`) each section sequentially:
+   * **DDL Section:** Creates the `QUANLY_PHONGKHAM` database and all 11 tables with integrity constraints.
+   * **DML Section:** Populates sample records and executes sample `UPDATE` / `DELETE` transactions.
+   * **DQL, VIEW & INDEX Section:** Runs 12 analytical business queries and creates the database views and indexes.
+
+### Option 2: Restore from Backup File (`.bak`)
+1. Open **SSMS**, right-click **Databases** in Object Explorer ➔ select **Restore Database...**
+2. Under **Source**, choose **Device** ➔ click `...` ➔ **Add** ➔ browse to `backup/QUANLY_PHONGKHAM.bak`.
+3. Click **OK** to restore the complete database schema and pre-loaded dataset.
